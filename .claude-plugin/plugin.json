@@ -1,0 +1,23 @@
+{
+  "name": "rehauz",
+  "version": "1.1.0",
+  "description": "Prices of new products in web shops in Bosnia and Herzegovina, and a shopping guide: the cheapest shop, the same product elsewhere, whether a discount is real. Also fuel prices, published price lists, phones on operators' contracts and the cost of an order from abroad.",
+  "author": {
+    "name": "Qafana d.o.o.",
+    "email": "kontakt@rehauz.com",
+    "url": "https://rehauz.com"
+  },
+  "homepage": "https://rehauz.com/ai",
+  "privacyPolicyUrl": "https://rehauz.com/privatnost",
+  "license": "MIT",
+  "keywords": [
+    "prices",
+    "price comparison",
+    "shopping",
+    "Bosnia and Herzegovina",
+    "BiH",
+    "KM",
+    "cijene",
+    "kupovina"
+  ]
+}

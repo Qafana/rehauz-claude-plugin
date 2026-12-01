@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rehauz": {
+      "type": "http",
+      "url": "https://api.rehauz.com/mcp"
+    }
+  }
+}
