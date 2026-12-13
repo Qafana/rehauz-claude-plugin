@@ -1,7 +1,7 @@
 {
   "name": "rehauz",
-  "version": "1.2.0",
-  "description": "Prices of new products in web shops in Bosnia and Herzegovina, and a shopping guide: the cheapest shop, the same product elsewhere, whether a discount is real. Also fuel prices, published price lists, phones on operators' contracts and the cost of an order from abroad. On your word it also puts a product on your rehauz wish list, and rehauz tells you when its price falls.",
+  "version": "1.3.0",
+  "description": "Prices of new products in web shops in Bosnia and Herzegovina, and a shopping guide: the cheapest shop, the same product elsewhere, whether a discount is real. Also fuel prices, published price lists, phones on operators' contracts, the cost of an order from abroad and of importing a car. On your word it also puts a product on your rehauz wish list, and rehauz tells you when its price falls.",
   "author": {
     "name": "Qafana d.o.o.",
     "email": "kontakt@rehauz.com",

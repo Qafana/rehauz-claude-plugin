@@ -1,13 +1,13 @@
 ---
 name: kupovina-bih
-description: Use when someone wants to buy a new product in Bosnia and Herzegovina or asks what it costs there, in KM - the cheapest shop, what to buy within a budget, how a sale price compares with the prices rehauz recorded, or the same product in other BiH web shops (e.g. "najjeftiniji TV 55 do 750 KM", "koju veš mašinu uzeti do 600 KM", "je li ovo stvarno sniženje"). Not for used items, cars, real estate or shops outside BiH.
+description: Use when someone wants to buy a new product in Bosnia and Herzegovina or asks what it costs there, in KM - the cheapest shop, what to buy within a budget, how a sale price compares with the prices rehauz recorded, or the same product in other BiH web shops (e.g. "najjeftiniji TV 55 do 750 KM", "koju veš mašinu uzeti do 600 KM", "je li ovo stvarno sniženje"). Not for used items, used cars, real estate or shops outside BiH.
 ---
 
 # Shopping in Bosnia and Herzegovina
 
 The rehauz tools hold the prices of new products in several hundred BiH web shops, in KM, read once a day: `search_products`, `find_same_product`, `price_history`, `list_shops`. Every offer links to the shop's own product page, where the person buys.
 
-Beside them: `phone_contract` gives the mobile operators' offers of a phone on a 12 or 24 month contract, with the phone's lowest price in BiH web shops; `import_cost` works out what an order from a web shop abroad costs delivered in BiH, with customs duty and VAT; `fuel_prices` and `price_list` hold fuel prices and published price lists (ski passes, building materials, electricity, water, transport and more), each price with its source's date.
+Beside them: `phone_contract` gives the mobile operators' offers of a phone on a 12 or 24 month contract, with the phone's lowest price in BiH web shops; `import_cost` works out what an order from a web shop abroad costs delivered in BiH, with customs duty and VAT; `car_import_cost` works out what a car bought abroad costs once through customs and homologated in BiH; `fuel_prices` and `price_list` hold fuel prices and published price lists (ski passes, building materials, electricity, water, transport, new cars' list prices at their importers and more), each price with its source's date.
 
 ## 1. Search the way BiH shops title products
 
@@ -38,7 +38,8 @@ A crossed-out price (`old_price_km`) is the shop's own claim. `price_history` wi
 - Then one or two alternatives worth knowing: the cheapest one in stock, or a better model for a little more.
 - A phone the person may take on a contract: the contract's total holds the tariff's months as well, so it is neither cheaper nor dearer than a shop's price; give both and say what each holds.
 - An order from a web shop abroad: `import_cost` gives its cost delivered in BiH, an estimate; set it beside the BiH shops' price for the same product.
+- A car bought abroad: `car_import_cost` gives its duty, VAT and homologation in BiH, an estimate, and whether its Euro standard may be registered; it holds no car's price, and registration, insurance and the road fee are not in it.
 - Every price with where it was read: rehauz's offers with their shop, date read and link; a price from any other page with that page's link, kept apart from rehauz's offers. A price whose page is not at hand is not quoted. Where two sources give one shop different prices, give both with their dates.
 - Prices come from a daily read: the price and stock are checked in the shop before paying.
 - What the data does not hold: the delivery cost, the warranty (an official BiH distributor or not), paying in instalments with a BiH bank card, what is in the box. Name the ones that matter for this purchase, to check on the shop's page.
-- Second-hand listings, cars and real estate are not in rehauz's data; if the person asks for them, say so.
+- Second-hand listings, used cars and real estate are not in rehauz's data; if the person asks for them, say so. A new car's list price at its BiH importer is in `price_list` (topic `cars`).
