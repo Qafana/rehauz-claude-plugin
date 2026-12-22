@@ -15,6 +15,7 @@ Beside them: `phone_contract` gives the mobile operators' offers of a phone on a
 - A broad request ("najbolji TV 55 do 750 KM"): search the product type with its key size or feature, with the budget as `max_price_km`, then the two or three likeliest models by their exact names or model codes.
 - A model code is the most precise query ("55PUS8400"). If a code with a region suffix ("/12", "/EU") finds nothing, try it without.
 - `in_stock_only` when the person needs it now.
+- The cheapest one of a kind ("najjeftiniji usisivač do 300 KM"): the product type as the query, the budget as `max_price_km`, and `sort` "price", which lists the products whose titles say every word cheapest first.
 - A link to a BiH shop's product page, or a barcode: `find_same_product`.
 - Nothing found: try the other words for it (TV and televizor, perilica and veš mašina) before saying so.
 

@@ -5,7 +5,7 @@ rehauz gives Claude the prices of new products in several hundred web shops in B
 ## What is inside
 
 - **The rehauz MCP server**, `https://api.rehauz.com/mcp` (the same server as the rehauz connector in Claude's directory). Nine read-only tools, and three for your account's wish list:
-  - `search_products`: search by name, model or type, within a price range, in stock only if you wish;
+  - `search_products`: search by name, model or type, within a price range, in stock only and cheapest first if you wish;
   - `find_same_product`: the same product in other shops, from a shop's product link or a barcode;
   - `price_history`: how one offer's price changed, from rehauz's daily reads since 19 November 2026;
   - `list_shops`: the shops rehauz reads;
